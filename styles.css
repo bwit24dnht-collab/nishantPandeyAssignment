@@ -1,0 +1,18 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+pre code {
+    background-color: #e9ecef;
+    padding: 15px;
+    display: block;
+    overflow-x: auto;
+}
